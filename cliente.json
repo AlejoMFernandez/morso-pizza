@@ -1,0 +1,739 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "morso-pizza",
+ "nombre": "MORSO Pizzeria Napoletana",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491158013575",
+ "instagram": "morso.pizza",
+ "prefijoPedido": "MO",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.png",
+  "logoPanel": "img/logo-claro.png",
+  "favicon": "img/favicon.png",
+  "logoClaro": "img/logo-claro.png",
+  "isotipo": "img/favicon.png",
+  "colores": {
+   "fondo": "#F3E6E0",
+   "superficie": "#FBF8F4",
+   "texto": "#231A17",
+   "primario": "#C3202A",
+   "acento": "#2B4A39",
+   "borde": "#E2CFC7"
+  },
+  "fuentes": {
+   "titulos": "'Plex Serif', Georgia, serif",
+   "texto": "'Plex Mono', ui-monospace, monospace",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "suave",
+   "borde": "1.5px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": true,
+  "admin": true
+ },
+ "direccion": "Arcos 2023, Belgrano, CABA",
+ "horarios": {
+  "lun": [],
+  "mar": [
+   [
+    "12:00",
+    "00:00"
+   ]
+  ],
+  "mie": [
+   [
+    "12:00",
+    "00:00"
+   ]
+  ],
+  "jue": [
+   [
+    "12:00",
+    "00:00"
+   ]
+  ],
+  "vie": [
+   [
+    "12:00",
+    "00:00"
+   ]
+  ],
+  "sab": [
+   [
+    "12:00",
+    "00:00"
+   ]
+  ],
+  "dom": [
+   [
+    "12:00",
+    "00:00"
+   ]
+  ]
+ },
+ "reservas": {
+  "intervaloMin": 30,
+  "duracionMin": 90,
+  "capacidad": 40,
+  "maxPersonas": 10,
+  "anticipacionMin": 60,
+  "diasAdelante": 21,
+  "ultimoTurnoMin": 90,
+  "cerrados": []
+ },
+ "pedidos": {
+  "aviso": "panel",
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 20,
+   "asap": true
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "platos-chicos",
+    "nombre": "Platos chicos"
+   },
+   {
+    "id": "pizzas",
+    "nombre": "Pizzas"
+   },
+   {
+    "id": "cocina",
+    "nombre": "Platos de cocina",
+    "bajada": "Almorso: al mediodía, de 12:00 a 16:30 hs. A la noche siguen la Caesar y el risotto."
+   },
+   {
+    "id": "sandwiches",
+    "nombre": "Sándwiches en pan de pizza",
+    "bajada": "Almorso: al mediodía. A la noche sigue el de albóndigas."
+   },
+   {
+    "id": "postres",
+    "nombre": "Postres"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Aperitivos, cervezas y bebidas"
+   },
+   {
+    "id": "cafeteria",
+    "nombre": "Cafetería"
+   },
+   {
+    "id": "vinos",
+    "nombre": "Vinos",
+    "bajada": "Vino por copa: consultar."
+   }
+  ],
+  "productos": [
+   {
+    "id": "empanada",
+    "categoria": "platos-chicos",
+    "nombre": "Empanada de carne, cortada a cuchillo",
+    "descripcion": "",
+    "precio": 5200
+   },
+   {
+    "id": "faina",
+    "categoria": "platos-chicos",
+    "nombre": "Fainá clásica, pesto de albahaca",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "olivas",
+    "categoria": "platos-chicos",
+    "nombre": "Olivas marinadas",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "img/p-olivas.webp"
+   },
+   {
+    "id": "ensalada-verde",
+    "categoria": "platos-chicos",
+    "nombre": "Ensalada de hojas verdes",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "escabeche",
+    "categoria": "platos-chicos",
+    "nombre": "Escabeche de pimientos y alubias, en cocción lenta",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "stracciatella",
+    "categoria": "platos-chicos",
+    "nombre": "Stracciatella",
+    "descripcion": "",
+    "precio": 12900,
+    "foto": "img/p-stracciatella.webp"
+   },
+   {
+    "id": "bresaola-plato",
+    "categoria": "platos-chicos",
+    "nombre": "Bresaola",
+    "descripcion": "",
+    "precio": 12900
+   },
+   {
+    "id": "bunuelos",
+    "categoria": "platos-chicos",
+    "nombre": "Buñuelos de garbanzos y kale, mayonesa de alcaparras",
+    "descripcion": "",
+    "precio": 12900
+   },
+   {
+    "id": "berenjenas",
+    "categoria": "platos-chicos",
+    "nombre": "Berenjenas fritas con pomodoro y parmesano",
+    "descripcion": "",
+    "precio": 14500,
+    "foto": "img/p-berenjenas.webp"
+   },
+   {
+    "id": "albondigas",
+    "categoria": "platos-chicos",
+    "nombre": "Albóndigas en pomodoro, parmesano y albahaca",
+    "descripcion": "",
+    "precio": 17900
+   },
+   {
+    "id": "croquetas",
+    "categoria": "platos-chicos",
+    "nombre": "Croquetas de ossobuco, aderezo de gorgonzola",
+    "descripcion": "",
+    "precio": 17900,
+    "foto": "img/p-bunuelos.webp"
+   },
+   {
+    "id": "faina-morso",
+    "categoria": "platos-chicos",
+    "nombre": "Fainá MORSO",
+    "descripcion": "Crema y escabeche de alubias, pickles de hinojo, peperonata y orégano fresco.",
+    "precio": 17900,
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "focaccia",
+    "categoria": "platos-chicos",
+    "nombre": "Porción de focaccia",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "img/p-focaccia.webp"
+   },
+   {
+    "id": "marinara",
+    "categoria": "pizzas",
+    "nombre": "Marinara",
+    "descripcion": "Pomodoro, orégano, ajo, albahaca y AOVE.",
+    "precio": 21900
+   },
+   {
+    "id": "margherita",
+    "categoria": "pizzas",
+    "nombre": "Margherita",
+    "descripcion": "Pomodoro, parmesano, fior di latte, albahaca y AOVE.",
+    "precio": 25900,
+    "foto": "img/pz-margherita.webp"
+   },
+   {
+    "id": "papa",
+    "categoria": "pizzas",
+    "nombre": "Papa",
+    "descripcion": "Mozzarella, crema de provola ahumada, romero, parmesano y AOVE.",
+    "precio": 25900,
+    "foto": "img/pz-papa.webp"
+   },
+   {
+    "id": "cuatro",
+    "categoria": "pizzas",
+    "nombre": "Cuatro quesos",
+    "descripcion": "Fior di latte, fontina, parmesano, gorgonzola y miel.",
+    "precio": 25900,
+    "foto": "img/pz-cuatro.webp"
+   },
+   {
+    "id": "mortadella",
+    "categoria": "pizzas",
+    "nombre": "Mortadella",
+    "descripcion": "Pesto de albahaca, fior di latte, mortadella, ricota cremosa, albahaca fresca, pistacchios y parmesano.",
+    "precio": 32100,
+    "foto": "img/pz-mortadella.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "cebollas",
+    "categoria": "pizzas",
+    "nombre": "Quesos y cebollas",
+    "descripcion": "Mozzarella, provola ahumada, fior di latte, cebolla blanca, cebolla morada, ciboulette y pimienta negra.",
+    "precio": 25900,
+    "foto": "img/pz-cebollas.webp"
+   },
+   {
+    "id": "nduja",
+    "categoria": "pizzas",
+    "nombre": "Nduja",
+    "descripcion": "Pomodoro, mozzarella, nduja, orégano, miel y aceite de peperoncino.",
+    "precio": 31400,
+    "foto": "img/pz-nduja.webp",
+    "etiquetas": [
+     "picante"
+    ]
+   },
+   {
+    "id": "girgolas",
+    "categoria": "pizzas",
+    "nombre": "Gírgolas",
+    "descripcion": "Crema de provola ahumada y limón, fior di latte, gírgolas asadas, parmesano, salvia y demi glace de hongos.",
+    "precio": 27200,
+    "foto": "img/pz-girgolas.webp"
+   },
+   {
+    "id": "puttanesca",
+    "categoria": "pizzas",
+    "nombre": "Puttanesca",
+    "descripcion": "Clásica, con anchoas y albahaca. Vegana, con berenjena frita y albahaca.",
+    "precio": 24800,
+    "foto": "img/pz-puttanesca.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "bresaola",
+    "categoria": "pizzas",
+    "nombre": "Bresaola",
+    "descripcion": "Pomodoro, rúcula, stracciatella, bresaola, parmesano y AOVE.",
+    "precio": 31400,
+    "foto": "img/pz-bresaola.webp"
+   },
+   {
+    "id": "remolachas",
+    "categoria": "cocina",
+    "nombre": "Remolachas asadas",
+    "descripcion": "Stracciatella, verdes, quinoa roja tostada, gajos de naranja y arvejas frescas, vinagreta de cítricos.",
+    "precio": null,
+    "foto": "img/p-remolachas.webp"
+   },
+   {
+    "id": "caesar",
+    "categoria": "cocina",
+    "nombre": "Ensalada Caesar",
+    "descripcion": "Lechuga capuchina, radicchio rosso, aderezo caesar, parmesano, tiras de suprema crujientes y tostada de focaccia.",
+    "precio": 25900
+   },
+   {
+    "id": "spaghetti",
+    "categoria": "cocina",
+    "nombre": "Spaghetti",
+    "descripcion": "Pasta seca italiana con pomodoro, albóndigas, albahaca fresca y parmesano.",
+    "precio": null,
+    "foto": "img/p-spaghetti.webp"
+   },
+   {
+    "id": "lasagna",
+    "categoria": "cocina",
+    "nombre": "Lasagna bolognesa",
+    "descripcion": "Con bechamel, pomodoro y parmesano.",
+    "precio": null,
+    "foto": "img/p-lasagna.webp"
+   },
+   {
+    "id": "risotto",
+    "categoria": "cocina",
+    "nombre": "Risotto funghi",
+    "descripcion": "Hongos de pino, portobellos, demi-glace de shiitakes y parmesano.",
+    "precio": 29200
+   },
+   {
+    "id": "milanesa-cerdo",
+    "categoria": "cocina",
+    "nombre": "Milanesa de cerdo con hueso",
+    "descripcion": "Con ensalada de hojas verdes y vinagreta de cítricos.",
+    "precio": null,
+    "foto": "img/p-milanesa-cerdo.webp"
+   },
+   {
+    "id": "s-berenjenas",
+    "categoria": "sandwiches",
+    "nombre": "Berenjenas asadas",
+    "descripcion": "Con pomodoro, parmesano, fior di latte, AOVE y papas fritas.",
+    "precio": null
+   },
+   {
+    "id": "s-mortadella",
+    "categoria": "sandwiches",
+    "nombre": "Mortadella con pistacchios",
+    "descripcion": "Con stracciatella, pesto de albahaca y papas fritas.",
+    "precio": null,
+    "foto": "img/p-sandwich-mortadella.webp"
+   },
+   {
+    "id": "s-pollo",
+    "categoria": "sandwiches",
+    "nombre": "Milanesa de pollo",
+    "descripcion": "Con lechuga capuchina, aderezo caesar y papas fritas.",
+    "precio": null,
+    "foto": "img/p-sandwich-pollo.webp"
+   },
+   {
+    "id": "s-albondigas",
+    "categoria": "sandwiches",
+    "nombre": "Albóndigas",
+    "descripcion": "Con pomodoro, mozzarella, parmesano, albahaca y papas fritas.",
+    "precio": 29200
+   },
+   {
+    "id": "tiramisu",
+    "categoria": "postres",
+    "nombre": "Tiramisú",
+    "descripcion": "",
+    "precio": 12900,
+    "foto": "img/p-tiramisu.webp"
+   },
+   {
+    "id": "volcan",
+    "categoria": "postres",
+    "nombre": "Volcán de chocolate",
+    "descripcion": "Con corazón de Nutella y coulis de frutos rojos.",
+    "precio": 17900
+   },
+   {
+    "id": "helado",
+    "categoria": "postres",
+    "nombre": "Helado de vainilla, oliva, pistacchios y escamas de sal",
+    "descripcion": "",
+    "precio": 12900
+   },
+   {
+    "id": "torta-ricotta",
+    "categoria": "postres",
+    "nombre": "Torta de ricotta con peras asadas en almíbar",
+    "descripcion": "",
+    "precio": 12900
+   },
+   {
+    "id": "semifreddo",
+    "categoria": "postres",
+    "nombre": "Semifreddo de chocolate",
+    "descripcion": "Con crema batida de naranjas y praliné de almendras.",
+    "precio": 15400
+   },
+   {
+    "id": "b1",
+    "categoria": "bebidas",
+    "nombre": "Aperol Spritz",
+    "descripcion": "Aperitivos",
+    "precio": 13900
+   },
+   {
+    "id": "b2",
+    "categoria": "bebidas",
+    "nombre": "Negroni",
+    "descripcion": "Aperitivos",
+    "precio": 13900
+   },
+   {
+    "id": "b3",
+    "categoria": "bebidas",
+    "nombre": "Gin Tonic",
+    "descripcion": "Aperitivos",
+    "precio": 11900
+   },
+   {
+    "id": "b4",
+    "categoria": "bebidas",
+    "nombre": "Vermú con tónica o soda",
+    "descripcion": "Aperitivos",
+    "precio": 11900
+   },
+   {
+    "id": "b5",
+    "categoria": "bebidas",
+    "nombre": "Campari Tonic",
+    "descripcion": "Aperitivos",
+    "precio": 11900
+   },
+   {
+    "id": "b6",
+    "categoria": "bebidas",
+    "nombre": "Stella Artois tirada 330 ml",
+    "descripcion": "Cervezas",
+    "precio": 10900
+   },
+   {
+    "id": "b7",
+    "categoria": "bebidas",
+    "nombre": "Stella 0,0 % lata 473 ml",
+    "descripcion": "Cervezas",
+    "precio": 10900
+   },
+   {
+    "id": "b8",
+    "categoria": "bebidas",
+    "nombre": "Patagonia lata 410 ml",
+    "descripcion": "Cervezas",
+    "precio": 12900
+   },
+   {
+    "id": "b9",
+    "categoria": "bebidas",
+    "nombre": "Corona porrón 330 ml",
+    "descripcion": "Cervezas",
+    "precio": 12900
+   },
+   {
+    "id": "b10",
+    "categoria": "bebidas",
+    "nombre": "Corona 0,0 % porrón 330 ml",
+    "descripcion": "Cervezas",
+    "precio": 12900
+   },
+   {
+    "id": "b11",
+    "categoria": "bebidas",
+    "nombre": "Agua mineral con o sin gas",
+    "descripcion": "Sin alcohol",
+    "precio": 6500
+   },
+   {
+    "id": "b12",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa línea Coca-Cola",
+    "descripcion": "Sin alcohol",
+    "precio": 6500
+   },
+   {
+    "id": "c1",
+    "categoria": "cafeteria",
+    "nombre": "Espresso",
+    "descripcion": "",
+    "precio": 5100
+   },
+   {
+    "id": "c2",
+    "categoria": "cafeteria",
+    "nombre": "Espresso lungo",
+    "descripcion": "",
+    "precio": 5500
+   },
+   {
+    "id": "c3",
+    "categoria": "cafeteria",
+    "nombre": "Macchiato",
+    "descripcion": "",
+    "precio": 5700
+   },
+   {
+    "id": "c4",
+    "categoria": "cafeteria",
+    "nombre": "Tés (consultar variedades)",
+    "descripcion": "",
+    "precio": 5100
+   },
+   {
+    "id": "v1",
+    "categoria": "vinos",
+    "nombre": "Antro Burbujas",
+    "descripcion": "Espumantes y pet nat",
+    "precio": 27200
+   },
+   {
+    "id": "v2",
+    "categoria": "vinos",
+    "nombre": "Manos Negras Espumante Brut Nature",
+    "descripcion": "Espumantes y pet nat",
+    "precio": 37800
+   },
+   {
+    "id": "v3",
+    "categoria": "vinos",
+    "nombre": "Kung Fu Pet Nat",
+    "descripcion": "Espumantes y pet nat",
+    "precio": 63000
+   },
+   {
+    "id": "v4",
+    "categoria": "vinos",
+    "nombre": "Antro Clarete de Criollas",
+    "descripcion": "Rosados, claretes y naranjos",
+    "precio": 27200
+   },
+   {
+    "id": "v5",
+    "categoria": "vinos",
+    "nombre": "Solito Va Naranjo",
+    "descripcion": "Rosados, claretes y naranjos",
+    "precio": 39100
+   },
+   {
+    "id": "v6",
+    "categoria": "vinos",
+    "nombre": "Flora by Zaha Rosé de Pinot Noir",
+    "descripcion": "Rosados, claretes y naranjos",
+    "precio": 40600
+   },
+   {
+    "id": "v7",
+    "categoria": "vinos",
+    "nombre": "Casarena Estate Chardonnay",
+    "descripcion": "Blancos",
+    "precio": 22300
+   },
+   {
+    "id": "v8",
+    "categoria": "vinos",
+    "nombre": "Litro de vino blanco",
+    "descripcion": "Blancos",
+    "precio": 24900
+   },
+   {
+    "id": "v9",
+    "categoria": "vinos",
+    "nombre": "Solito Va Semillón",
+    "descripcion": "Blancos",
+    "precio": 25700
+   },
+   {
+    "id": "v10",
+    "categoria": "vinos",
+    "nombre": "Antro Sauvignon Blanc",
+    "descripcion": "Blancos",
+    "precio": 27200
+   },
+   {
+    "id": "v11",
+    "categoria": "vinos",
+    "nombre": "Manos Negras Blend de Blancas Stone Soil",
+    "descripcion": "Blancos",
+    "precio": 29900
+   },
+   {
+    "id": "v12",
+    "categoria": "vinos",
+    "nombre": "Zaha Semillón",
+    "descripcion": "Blancos",
+    "precio": 48500
+   },
+   {
+    "id": "v13",
+    "categoria": "vinos",
+    "nombre": "Litro de vino tinto",
+    "descripcion": "Tintos ligeros",
+    "precio": 24900
+   },
+   {
+    "id": "v14",
+    "categoria": "vinos",
+    "nombre": "Solito Va Cabernet Franc",
+    "descripcion": "Tintos ligeros",
+    "precio": 25700
+   },
+   {
+    "id": "v15",
+    "categoria": "vinos",
+    "nombre": "Antro Pinot Noir",
+    "descripcion": "Tintos ligeros",
+    "precio": 27200
+   },
+   {
+    "id": "v16",
+    "categoria": "vinos",
+    "nombre": "Manos Negras Red Soil Pinot Noir",
+    "descripcion": "Tintos ligeros",
+    "precio": 37300
+   },
+   {
+    "id": "v17",
+    "categoria": "vinos",
+    "nombre": "Tigerstone Garnacha",
+    "descripcion": "Tintos ligeros",
+    "precio": 47600
+   },
+   {
+    "id": "v18",
+    "categoria": "vinos",
+    "nombre": "Matías Riccitelli Hey Malbec",
+    "descripcion": "Tintos de cuerpo medio",
+    "precio": 29400
+   },
+   {
+    "id": "v19",
+    "categoria": "vinos",
+    "nombre": "Flor de Cardón Malbec",
+    "descripcion": "Tintos de cuerpo medio",
+    "precio": 32200
+   },
+   {
+    "id": "v20",
+    "categoria": "vinos",
+    "nombre": "Leticia Cab Cab",
+    "descripcion": "Tintos de cuerpo medio",
+    "precio": 33900
+   },
+   {
+    "id": "v21",
+    "categoria": "vinos",
+    "nombre": "Tutú Malbec Calcáreo Mix",
+    "descripcion": "Tintos de cuerpo medio",
+    "precio": 47600
+   }
+  ]
+ },
+ "cartaQR": {
+  "pedir": true,
+  "estilo": "marca",
+  "textos": {
+   "titulo": "La carta de MORSO"
+  }
+ },
+ "textos": {
+  "tuPedido": "Tu comanda",
+  "verPedido": "Ver comanda",
+  "carritoVacio": "La comanda está vacía.",
+  "carritoVacioSub": "Sumá una pizza desde la carta y aparece acá.",
+  "seguir": "Seguir mirando",
+  "pedidoListo": "¡Comanda en el horno!",
+  "pedidoListoSub": "Tu código es {codigo}. Ya la tienen en el panel: te esperamos en Arcos 2023.",
+  "enviarPedido": "Mandar la comanda",
+  "rhTitulo": "¿Cuándo pasás a retirarla?",
+  "reservarMesa": "Pedí tu mesa"
+ }
+}
